@@ -1,4 +1,4 @@
-# Realm Weave: Virtual World Economic Infrastructure
+# Virtual World Economic Infrastructure
 
 Realm Weave is a decentralized economic coordination layer for virtual worlds built with Clarity on the Stacks blockchain.
 
